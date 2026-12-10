@@ -39,6 +39,7 @@ jobs:
       pages: write # GitHub Pages
       attestations: write # release provenance
     secrets: inherit # zizmor: ignore[secrets-inherit] the only way GitHub Environment secrets reach a reusable workflow
+    # Delete `with:` entirely for a repository that only needs CI and releases.
     with:
       deploy: |
         - target: github-pages
